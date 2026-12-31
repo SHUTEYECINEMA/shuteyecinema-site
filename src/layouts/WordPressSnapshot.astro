@@ -14,7 +14,12 @@ const canonical = Astro.site ? new URL(base+route+(route?'/':''),Astro.site).hre
 {canonical && <link rel="canonical" href={canonical}/>}
 <Fragment set:html={localize(page.head)}/>
 <style is:global>html.js body{opacity:1}html.js .card{opacity:1}
-@media (min-width: 1024px) { body { zoom: 1.5; } }
+@media (min-width: 1024px) {
+  body { zoom: 1.5; }
+  body.home .site-branding, body.home .site-title { text-align: center; }
+  body.home .site-description { float: none; width: 100%; max-width: none; text-align: center; }
+  body.home #post-13767 { padding-inline: 0; }
+}
 </style>
 </head>
 <body class={page.bodyClass}>
