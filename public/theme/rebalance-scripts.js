@@ -1,0 +1,3 @@
+/*!
+ * Script for Rebalance
+ */(function(i){var t=true;if(1==Rebalance.is_rtl){t=false}i(document).ready(function(){var a=i("#infinite-wrap"),e=i(".js body");a.append('<div class="grid-sizer"></div>			<div class="grid-item"></div>			<div class="grid-item grid-item--width2"></div>');i(".entry-footer").append(i("#jp-post-flair").detach());e.animate({opacity:1},30);i(function(){a.imagesLoaded(function(){a.masonry({columnWidth:".grid-sizer",gutter:0,percentPosition:true,itemSelector:".card",transitionDuration:0,isFitWidth:false,isOriginLeft:t})});a.find(".card").animate({"opacity":1})})});i(document).on("post-load",function(){var t=i("#infinite-wrap");t.imagesLoaded(function(){t.masonry("reloadItems").masonry("layout");t.find(".card").animate({"opacity":1})})})})(jQuery);

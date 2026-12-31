@@ -1,0 +1,9 @@
+---
+import WordPressSnapshot from '../layouts/WordPressSnapshot.astro';
+import fs from 'node:fs';
+import path from 'node:path';
+const home=JSON.parse(fs.readFileSync(path.resolve('src/data/e3b0c44298fc1c149afb.json'),'utf8'));
+const body=`<div id="page" class="site"><header class="site-header" id="masthead"><div class="col-width header-wrap"><div class="site-heading"><div class="site-branding"><p class="site-title"><a href="__SEC_ROOT__" rel="home">SHUT-EYE CINEMA</a></p></div></div></div><div class="col-width sub-header-wrap"><p class="site-description">An ideological guide to perverted cinema.</p></div></header><div id="content" class="site-content clear"><div class="col-width"><main id="main" class="site-main"><h1>Search</h1><form id="sec-search"><input name="s" aria-label="Search articles" type="search" placeholder="Search…" required><button>Search</button></form><p id="sec-status" role="status"></p><ol id="sec-results"></ol></main></div></div></div><script src="__SEC_ROOT__theme/search.js" defer></script>`;
+const page={...home,path:'search',title:'Search – SHUT-EYE CINEMA',bodyClass:'search wp-theme-pubrebalance custom-background customizer-styles-applied',body};
+---
+<WordPressSnapshot {page}/>

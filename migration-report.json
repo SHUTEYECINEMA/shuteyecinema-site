@@ -1,0 +1,45 @@
+{
+  "captured_routes": 1242,
+  "posts": 645,
+  "pages": 22,
+  "media_sources": 685,
+  "local_media_sources": 679,
+  "css_bundles": 28,
+  "theme_assets": 37,
+  "source_capture_failures": {
+    "2024/04/28/little-dark-age-russian-cinema": "redirect:2026/12/28/little-dark-age-russian-cinema"
+  },
+  "asset_failures": {
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2018/06/53vwvy31.png": "HTTP Error 403: Forbidden",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2017/05/junior-4-png1.jpg": "HTTP Error 403: Forbidden",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2024/05/ji94tmvjnm8.jpeg": "HTTP Error 403: Forbidden",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2018/05/crowley-thoth-tarot-deck1.pdf": "HTTP Error 403: Forbidden",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2017/05/882326-funny-god-toilet-paper2.jpg": "HTTP Error 403: Forbidden",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2017/04/eyes-wide-shut.jpg": "HTTP Error 403: Forbidden"
+  },
+  "theme_failures": {},
+  "external_image_urls": 169,
+  "recovered_derivative_images": {
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2025/03/bat2.webp": "media/live/a914835f29af97dc59b1.webp",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2024/04/trolls-frozen.webp": "media/live/f5e8584ec86043f77a17.webp",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2025/09/red-eye.webp": "media/live/a1630d826f89870834de.webp",
+    "https://shuteyecinema.wordpress.com/wp-content/uploads/2024/06/favicon-hd.jpeg": "media/live/7618ca12c0707afd21e7.jpeg"
+  },
+  "captured_on": "2026-12-29",
+  "generated_html_pages": 1245,
+  "redirects": {
+    "2024/04/28/little-dark-age-russian-cinema/": "2026/12/28/little-dark-age-russian-cinema/"
+  },
+  "validation": {
+    "root_build": "passed",
+    "github_repository_base_path_build": "passed",
+    "local_reference_checks": 116809,
+    "unresolved_local_references": 0,
+    "chromium_rendered_views": [
+      "desktop homepage",
+      "mobile homepage",
+      "desktop article"
+    ],
+    "direct_live_pixel_comparison": "unavailable due to browser certificate validation failure"
+  }
+}
